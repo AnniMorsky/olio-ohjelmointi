@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\H6B.dir/objects.a
+C:\Qt\Tools\mingw1510_64\bin\ar.exe qc CMakeFiles\H6B.dir/objects.a @CMakeFiles\H6B.dir\objects1.rsp
+C:\Qt\Tools\mingw1510_64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\H6B.dir/objects.a -Wl,--no-whole-archive -o H6B.exe -Wl,--out-implib,libH6B.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\H6B.dir\linkLibs.rsp

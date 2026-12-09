@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-df25aae973403779230b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "H6B",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "H6B::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-H6B-Debug-35c8c23354034c427c64.json",
+					"name" : "H6B",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "H6B_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-H6B_autogen-Debug-ff4e185d8eb492d93a37.json",
+					"name" : "H6B_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "H6B_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-H6B_autogen_timestamp_deps-Debug-28d679661cf6827c5f16.json",
+					"name" : "H6B_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/annim/OneDrive/Tiedostot/H6B/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/annim/OneDrive/Tiedostot/H6B"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
